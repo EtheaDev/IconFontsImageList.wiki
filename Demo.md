@@ -1,6 +1,6 @@
 # Demo
 
-Using the Demo project located in: IconFontsImageList\Demo\DXXX you can see how it simple to use this component, expecially to make operation normally difficult with normal ImageList, like resizing and changing colors.
+Using the Demo project located in: IconFontsImageList\Demo\DXXX you can see how it simple to use this component, expecially to make operation normally difficult with standard ImageList, like resizing and changing colors.
 
 ## Resize icons:
 
