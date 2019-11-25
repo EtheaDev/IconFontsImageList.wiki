@@ -29,6 +29,7 @@ If you leave StoreBitmap false, the dfm contains only Collection definitions.
         Character = #61445
       end
       item
+        FontColor = clMaroon
         IconName = 'Delete'
         Character = #61888
       end
@@ -41,6 +42,7 @@ If you leave StoreBitmap false, the dfm contains only Collection definitions.
         Character = #62127
       end
       item
+        FontColor = clTeal
         IconName = 'Android head'
         Character = #63375
       end
@@ -60,3 +62,4 @@ If you leave StoreBitmap false, the dfm contains only Collection definitions.
     Top = 304
   end
 ```
+Notice than the "Delete" and the "Android Head" Icons uses a specific color.
