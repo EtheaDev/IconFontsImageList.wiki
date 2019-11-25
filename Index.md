@@ -1,5 +1,5 @@
 ## Index
 
 * [Overview of the component](Overview)
-* Usage of the component
+* [Usage of the component](Usage)
 * Demo
