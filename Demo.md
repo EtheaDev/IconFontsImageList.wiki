@@ -1,6 +1,6 @@
 # Demo
 
-using the Demo project located in: IconFontsImageList\Demo\DXXX you can see how it simple to use this component, expecially to make operation normally difficult with normal ImageList, like resizing and changing colors.
+Using the Demo project located in: IconFontsImageList\Demo\DXXX you can see how it simple to use this component, expecially to make operation normally difficult with normal ImageList, like resizing and changing colors.
 
 ## Resize icons:
 
@@ -11,7 +11,7 @@ IconFontsImageList.Size := TrackBar.Position;
 ```
 The imagelist redraw all the Icons with perfect rescaling!
 
-## Change Icons colors:
+## Change Icons color:
 Using the GroupBox at top-left of the Main form, you can see a tipical usage of this component: when a user change the appereance (Style) of the application, you can change the color of all the Icons, with a single line of code:
 ```pascal
   if LStyleName = 'Windows' then
