@@ -14,7 +14,7 @@ Install DesignTime package: dclIconFontsImageList_DXXX
 
 ## Getting started
 
-Start here for further information.
+Start [here](Index) for further information.
 
 ## License
 
