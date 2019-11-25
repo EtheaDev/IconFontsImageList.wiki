@@ -32,6 +32,6 @@ Using the GroupBox at top-left of the Main form, you can see a tipical usage of 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif)
 
 ## Performance:
-With the demo you can test the performance of the component to build hundred of Icons in a very fast way.
+With the demo you can test the performance of the component to build hundreds of Icons in a very fast way.
 Try to rebuild Icons using the IconBuilder panel of the Main form.
 
