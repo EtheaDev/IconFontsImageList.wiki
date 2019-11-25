@@ -29,6 +29,7 @@ Using the GroupBox at top-left of the Main form, you can see a tipical usage of 
   else if LStyleName = 'Windows10 Purple' then
     IconFontsImageList.UpdateIconsAttributes(clRed, clPurple);
 ```
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif)
 
 ## Performance:
 With the demo you can test the performance of the component to build hundred of Icons in a very fast way.
