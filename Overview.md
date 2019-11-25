@@ -39,5 +39,5 @@ Settings "FontName", "FontColor" or "MaskColor" updates all attributes of any it
 Setting "Size" resize all Icons at new size.
 
 ## Advanced Image Editor
-At design time is very easy to build the Icons using the Advanced Image Editor supplied with the component.
+At design time is very easy to build the Icons using the [Advanced Image Editor](Image-Editor) supplied with the component.
 
