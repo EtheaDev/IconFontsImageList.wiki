@@ -34,6 +34,7 @@ At item level you can define:
 * RedrawImages
 
 **Implicit Methods:**
+
 Settings "FontName", "FontColor" or "MaskColor" updates all attributes of any item with no specific value assigned.
 Setting "Size" resize all Icons at new size.
 
