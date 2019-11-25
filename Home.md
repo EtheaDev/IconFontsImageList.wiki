@@ -12,6 +12,12 @@ Build RunTime package: IconFontsImageList_DXXX
 
 Install DesignTime package: dclIconFontsImageList_DXXX
 
+## Prerequisites
+
+the Demo uses the *materialdesignicons-webfont.ttf* Icons, so you must install it in your system.
+
+Download it from: [https://materialdesignicons.com](https://materialdesignicons.com) or use the file present in Fonts folder.
+
 ## Getting started
 
 Start [here](Index) for further information.
