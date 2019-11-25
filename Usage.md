@@ -1,0 +1,62 @@
+# Usage of the component
+
+## Define component at design-time
+
+The IconFontsImageList component is very easy to use.
+
+Before using it, remember to install the WebFont that contains the icons to use. Look at those ones for example:
+
+[material-design-icons](https://materialdesignicons.com)
+
+[segoe-ui-symbol-font](https://docs.microsoft.com/it-it/windows/uwp/design/style/segoe-ui-symbol-font)
+
+Drop the component into your Form or Datamodule, and define the size of the Icons in pixel, the FontName, the FontColor and the MaskColor. 
+
+Then fill the IconFontsItems collection with the characters used to build the Icons into the ImageList. If you don't specify FontName, FontColor, MaskColor the Icons will be generated using the default values of the IconFontsImageList. The IconName is optional but can help you reading the dfm, in version control operation or to obtain ImageIndex of the Icon by name.
+
+You can do that also with the [Advanced Image Editor](Image-Editor).
+
+Notice that if you set True to StoreBitmap, then the Icons are stored directly into dfm so the component don't need to rebuild Icons from Collection definitions.
+
+If you leave StoreBitmap false, the dfm contains only Collection definitions.
+
+```pascal
+  object IconFontsImageList: TIconFontsImageList
+    OnChange = IconFontsImageListChange
+    IconFontItems = <
+      item
+        IconName = 'Account'
+        Character = #61445
+      end
+      item
+        IconName = 'Delete'
+        Character = #61888
+      end
+      item
+        IconName = 'Amazon'
+        Character = #61485
+      end
+      item
+        IconName = 'Google chrome'
+        Character = #62127
+      end
+      item
+        IconName = 'Android head'
+        Character = #63375
+      end
+      item
+        IconName = 'File-replace'
+        Character = #64279
+      end
+      item
+        IconName = 'Account-search'
+        Character = #61462
+      end>
+    FontName = 'Material Design Icons'
+    FontColor = clBlack
+    MaskColor = clBtnFace
+    Size = 32
+    Left = 368
+    Top = 304
+  end
+```
