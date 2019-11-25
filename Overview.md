@@ -1,3 +1,42 @@
-## Overview of the component
+# Overview of the component
 
+## Properties
 TIconFontsImageList is a VCL component for Delphi derived from TImageList component, that auto-build icons using a collection of TIconFontsImageListItems.
+
+At component level you can define:
+* Size (in pixel) of the icons
+* StoreBitmap (default false) to save Bitmap into dfm
+
+and some default values if not defined at Item level:
+* FontName 
+* FontColor
+* MaskColor
+
+At item level you can define:
+* Character
+* FontIconDec (character in decimal)
+* FontIconHex (character in hexadecimal)
+* IconName (optional)
+* FontName (if different from default)
+* FontColor (if different from default)
+* MaskColor (if different from default)
+
+## Methods
+**Method available for single Icon:**
+* AddIcon
+* Delete
+* Replace
+
+**Multiple Icons methods:**
+* AddIcons
+* UpdateIconsAttributes
+* ClearIcons
+* RedrawImages
+
+**Implicit Methods:**
+Settings "FontName", "FontColor" or "MaskColor" updates all attributes of any item with no specific value assigned.
+Setting "Size" resize all Icons at new size.
+
+## Advanced Image Editor
+At design time is very easy to build the Icons using the Advanced Image Editor supplied with the component.
+
