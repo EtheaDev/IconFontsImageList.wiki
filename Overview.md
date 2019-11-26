@@ -5,7 +5,7 @@ TIconFontsImageList is a VCL component for Delphi derived from TImageList compon
 
 At component level you can define:
 * Size (in pixel) of the icons
-* StoreBitmap (default false) to save Bitmap into dfm
+* StoreBitmap (default false) to save Bitmap into dfm (available only from Delphi 10.3)
 
 and some default values if not defined at Item level:
 * FontName 
