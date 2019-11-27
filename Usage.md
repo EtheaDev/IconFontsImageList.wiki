@@ -63,3 +63,5 @@ If you leave StoreBitmap false, the dfm contains only Collection definitions.
   end
 ```
 Notice than the "Delete" and the "Android Head" Icons uses a specific color.
+
+In the [Demo](Demo) supplied you can see the features in action...
