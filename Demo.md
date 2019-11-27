@@ -11,6 +11,8 @@ IconFontsImageList.Size := TrackBar.Position;
 ```
 The imagelist redraw all the Icons with perfect rescaling!
 
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif)
+
 ## Change Icons color:
 Using the GroupBox at top-left of the Main form, you can see a tipical usage of this component: when a user change the appereance (Style) of the application, you can change the color of all the Icons, with a single line of code:
 ```pascal
