@@ -1,6 +1,7 @@
 ## Index
 
 * [Overview of the component](Overview)
+  * [The Advanced Image Editor](Image-Editor)
 * [Usage of the component](Usage)
 * [Demo](Demo)
   * [Resize icons](ResizeIcons)
