@@ -5,7 +5,7 @@ Using the Demo project located in: IconFontsImageList\Demo\DXXX you can see how 
 See How-To:
 * [Resize Icons](ResizeIcons)
 * [Change Icons Color](ChangeIconsColor)
-* [Measure Performance](MeasurePerformace)
+* [Measure Performance](MeasurePerformance)
 
 
 
