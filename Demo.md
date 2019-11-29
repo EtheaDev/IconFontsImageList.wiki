@@ -5,8 +5,7 @@ Using the Demo project located in: IconFontsImageList\Demo\DXXX you can see how 
 See How-To:
 * [Resize Icons](ResizeIcons)
 * [Change Icons Color](ChangeIconsColor)
+* [Measure Performance](MeasurePerformace)
 
-## Performance:
-With the demo you can test the performance of the component to build hundreds of Icons in a very fast way.
-Try to rebuild Icons using the IconBuilder panel of the Main form.
+
 
