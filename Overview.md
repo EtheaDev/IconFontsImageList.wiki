@@ -3,6 +3,10 @@
 ## Properties
 TIconFontsImageList is a VCL component for Delphi derived from TImageList component, that auto-build icons using a collection of TIconFontsImageListItems.
 
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
+
+The Component is available at "Ethea" page, after installing the design-time Package located in \Packages\DXXX\dclIconFontsImageList.dpk
+
 At component level you can define:
 * Size (in pixel) of the icons
 * StoreBitmap (default false) to save Bitmap into dfm (available only from Delphi 10.3)
