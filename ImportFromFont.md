@@ -1,6 +1,6 @@
-##Import Icons from Font
+## Import Icons from Font
 
-Into IconFontsImageList Editor you can use the "Icon Builder".
+Into [Advanced Image Editor](Image-Editor) you can use the "Icon Builder".
 
 In this figure you can see the steps to import Icons:
 
