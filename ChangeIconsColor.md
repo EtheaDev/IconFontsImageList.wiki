@@ -1,5 +1,6 @@
 ## Change Icons color:
 
+Opening the [Demo project](Demo)  you can test how to Change Icons Color.
 
 Using the GroupBox at top-left of the Main form, you can see a tipical usage of this component: when a user change the appereance (Style) of the application, you can change the color of all the Icons, with a single line of code:
 ```pascal
