@@ -1,5 +1,6 @@
 ## Measure Performance
 
+Opening the [Demo project](Demo)  you can test how to Resize Icons.
 
 You can test the performance of the component to build hundreds of Icons in a very fast way.
 
