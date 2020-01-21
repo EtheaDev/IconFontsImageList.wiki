@@ -10,8 +10,8 @@ In this figure you can see the steps to import Icons:
 
 2) Click to "Show Char Map..." butto to open the window to navigate into fonts installed: select the same font!
 
-Selecting the desired font and the desired icons (3), you can **Select** (4) and **Copy** (5) the characters into clipboard.
+To select the desired font and the desired icons (3), you can **Select** (4) and **Copy** (5) the characters into clipboard.
 
 6) Then **Paste** into the Icon Builder 
 
-7) Click to **Build from chars** button to add new icons.
+7) and Click to **Build from chars** button to add new icons.
