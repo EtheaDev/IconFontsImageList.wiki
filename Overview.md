@@ -39,8 +39,8 @@ At item level you can define:
 
 **Implicit Methods:**
 
-Settings "FontName", "FontColor" or "MaskColor" updates all attributes of any item with no specific value assigned.
-Setting "Size" resize all Icons at new size.
+Setting "FontName", "FontColor" or "MaskColor" updates all attributes of any item with no specific value assigned.
+Setting "Size" resize all Icons at new size: you cannot have icons in different size in the same IconFontImageList.
 
 ## Advanced Image Editor
 At design time is very easy to build the Icons using the [Advanced Image Editor](Image-Editor) supplied with the component.
