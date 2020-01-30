@@ -5,6 +5,8 @@
 IconFontsImageList is a free Open-source component to simplify use of icons in a Delphi application using Icon Fonts (known also as Web Fonts), such the beautiful collection of "material design icons":
 [https://material.io/resources/icons/](https://material.io/resources/icons/)
 
+The Delphi versions supported starts from Delphi 7 to actual version.
+
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
 
 ## Installation
