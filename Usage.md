@@ -22,42 +22,42 @@ If you leave StoreBitmap false, the dfm contains only Collection definitions.
 
 ```pascal
   object IconFontsImageList: TIconFontsImageList
-    OnChange = IconFontsImageListChange
     IconFontItems = <
       item
+        FontIconDec = 61445
         IconName = 'Account'
-        Character = #61445
       end
       item
+        FontIconDec = 61888
         FontColor = clMaroon
         IconName = 'Delete'
-        Character = #61888
       end
       item
+        FontIconDec = 61485
         IconName = 'Amazon'
-        Character = #61485
       end
       item
+        FontIconDec = 62127
         IconName = 'Google chrome'
-        Character = #62127
       end
       item
+        FontIconDec = 63375
         FontColor = clTeal
         IconName = 'Android head'
-        Character = #63375
       end
       item
+        FontIconDec = 64279
         IconName = 'File-replace'
-        Character = #64279
       end
       item
+        FontIconDec = 61462
         IconName = 'Account-search'
-        Character = #61462
       end>
     FontName = 'Material Design Icons'
     FontColor = clBlack
     MaskColor = clBtnFace
     Size = 32
+    OnFontMissing = IconFontsImageListFontMissing
     Left = 368
     Top = 304
   end
