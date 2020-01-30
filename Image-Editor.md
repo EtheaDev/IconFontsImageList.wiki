@@ -18,3 +18,7 @@ You can also specify a different Font on every single icon, look at this example
 ## Build multiple Icons from Font
 
 In this editor you can also [Import Icons from a Font](ImportFromFont) using the system Char Map windows.
+
+## Export icons to file
+
+Using "Export" button you can save a bitmap with all the icons of the ImageList
