@@ -18,7 +18,7 @@ You can do that also with the [Advanced Image Editor](Image-Editor).
 
 Notice that if you set True to StoreBitmap, then the Icons are stored directly into dfm so the component don't need to rebuild Icons from Collection definitions.
 
-If you leave StoreBitmap false, the dfm contains only Collection definitions.
+If you leave StoreBitmap* false, the dfm contains only Collection definitions.
 
 ```pascal
   object IconFontsImageList: TIconFontsImageList
@@ -65,3 +65,5 @@ If you leave StoreBitmap false, the dfm contains only Collection definitions.
 Notice than the "Delete" and the "Android Head" Icons uses a specific color.
 
 In the [Demo](Demo) supplied you can see the features in action...
+
+*StoreBitmap is available only from Delphi 10.3 version: in previous versions the component always stores the Bitmap into dfm.
