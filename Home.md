@@ -9,7 +9,7 @@ IconFontsImageList is a free Open-source component to simplify use of icons in a
 
 ## Installation
 
-Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of your Delphi version located in: IconFontsImageList\Packages\DXXX
+Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of your Delphi version located in: IconFontsImageList\Packages\DXXX. For Delphi7 the file to open is "IconFontsImageListPackage.bpg".
 
 Build RunTime package: IconFontsImageList_DXXX
 
