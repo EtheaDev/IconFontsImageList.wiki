@@ -14,7 +14,7 @@ A. Yes, it's completely free of use, under Apache license version 2.0. You can f
 
 **Q. Which Delphi version is supported?**
 
-A. The component works from Delphi 2010 to current version, because it uses the capability of drawing unicode characters. Maybe can work with Delphi 2009, try to check!
+A. The component works from Delphi 7 to current version. Some Delphi version don't have corresponding package, but you can use a similar package of another version.
 
 ***
 
