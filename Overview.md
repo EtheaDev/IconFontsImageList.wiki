@@ -17,9 +17,9 @@ and some default values if not defined at Item level:
 * MaskColor
 
 At item level you can define:
-* Character
-* FontIconDec (character in decimal)
-* FontIconHex (character in hexadecimal)
+* Character: Unicode char (not stored)
+* FontIconDec: Character value in decimal (stored in dfm)
+* FontIconHex: Character value in hexadecimal (not stored)
 * IconName (optional)
 * FontName (if different from default)
 * FontColor (if different from default)
@@ -44,4 +44,3 @@ Setting "Size" resize all Icons at new size: you cannot have icons in different 
 
 ## Advanced Image Editor
 At design time is very easy to build the Icons using the [Advanced Image Editor](Image-Editor) supplied with the component.
-
