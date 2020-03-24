@@ -24,14 +24,14 @@ At TIconFontsSourceItem level you can define, for each source item of then Image
 ## Image Editor
 Actually there isn't a specific component editor: to define the IconFontImageList properties you must use the Object Inspector and the Structure Editor to Add TIconFontsSourceItem items, TIconFontMultiResBitmap and TIconFontBitmapItem items.
 
-## TIconFontsImageFMX component
-TIconFontsImageFMX is an FMX component for Delphi derived from TImage component, that auto-build icon using a collection a TIconFontFixedMultiResBitmap (derived from TFixedMultiResBitmap) to build bitmaps for different scale using Icon Fonts.
+## TIconFontImageFMX component
+TIconFontImageFMX is an FMX component for Delphi derived from TImage component, that auto-build icon using a collection a TIconFontFixedMultiResBitmap (derived from TFixedMultiResBitmap) to build bitmaps for different scale using Icon Fonts.
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png)
 
-At TIconFontsImageListFMX component level you don't have to set nothing.
+At TIconFontImageFMX component level you don't have to set nothing.
 
-At TIconFontFixedBitmapItem level you can define, for each Scale:
+At TIconFontFixedBitmapItem level you can define, for each Scale factor:
 * FontName 
 * FontColor
 * Opacity
@@ -40,6 +40,8 @@ At TIconFontFixedBitmapItem level you can define, for each Scale:
 * FontIconHex: Character value in hexadecimal (not stored)
 * Size
 * IconName (optional)
+
+If you resize the image the MultiResBitmap rebuild the bitmap to show a perfect icon at any resolution.
 
 **Implicit Methods:**
 
