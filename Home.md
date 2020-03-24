@@ -1,15 +1,31 @@
 ## Welcome to the IconFontsImageList guide
 
-Actual official version 1.3
+Actual official version 1.4 (VCL) and First beta (FMX)
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
-IconFontsImageList is a free Open-source component to simplify use of icons in a Delphi application using Icon Fonts (known also as Web Fonts), such the beautiful collection of "material design icons":
+IconFontsImageList is a free Open-source component to simplify use of icons in a Delphi application (VCL and FMX) using Icon Fonts (known also as Web Fonts), such the beautiful collection of "material design icons":
 [https://material.io/resources/icons/](https://material.io/resources/icons/)
 
-The Delphi versions supported starts from Delphi 7 to actual version.
+The versions supported by the VCL version starts from Delphi 7 to actual version.
+
+The versions supported by the FMX version starts from Delphi 10.1 Berlin.
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
+
+## Quick overview of VCL Version ##
+
+Use the advanced Component Editor to easily create your Icons, from different Fonts:
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg)
+
+Change the color of all Icons of your application with "one line of code", according to the active VCL Style:
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif)
+
+Resize Icons at any pixel size is very simple:
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif)
 
 ## Installation
 
