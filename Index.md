@@ -6,7 +6,7 @@
 * [Overview of the FMX component](Overview-(FMX))
   * 
 * [Usage of the component](Usage)
-* [Demo Project](Demo)
+* [Demo Project](Demo-(VCL))
   * [Resize icons](ResizeIcons)
   * [Change icons color](ChangeIconsColor)
   * [Measure Performance](MeasurePerformance)
