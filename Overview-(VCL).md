@@ -1,4 +1,4 @@
-# Overview of the component
+# Overview of the VCL component
 
 ## Properties
 TIconFontsImageList is a VCL component for Delphi derived from TImageList component, that auto-build icons using a collection of TIconFontsImageListItems.
