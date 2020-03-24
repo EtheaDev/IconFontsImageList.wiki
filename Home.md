@@ -15,9 +15,9 @@ In this repository you can find all the sources of components and some demos.
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
 
-## Quick overview of VCL Version ##
+## Quick overview of IconFontsImageList VCL Version ##
 
-Use the advanced Component Editor to easily create your Icons, from different Fonts:
+Use the advanced Component Editor to easily create your Font Icons, from different Fonts:
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg)
 
@@ -29,17 +29,27 @@ Resize Icons at any pixel size is very simple:
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif)
 
+## Quick overview of IconFontsImageListFMX and IconFontImageFMX ##
+
+For FMX you can use two components: TIconFontsImageListFMX and TIconFontImageFMX.
+
+With TIconFontsImageListFMX you can easily create your Font Icons, from different Fonts, with autoresize support.
+
+With TIconFontImageFMX you can use a single Font Icon into a Image component with autoresize support.
+
+You can use any "Icon Font": remember to deploy them with you app and install them into the device.
+
 ## Installation
 
 Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of your Delphi version located in: IconFontsImageList\Packages\DXXX. For Delphi7 the file to open is "IconFontsImageListPackage.bpg".
 
-Build RunTime package: IconFontsImageList_DXXX
+Build RunTime package: IconFontsImageList_DXXX and IconFontsImageListFMX_DXXX
 
-Install DesignTime package: dclIconFontsImageList_DXXX
+Install DesignTime package: dclIconFontsImageList_DXXX and dclIconFontsImageListFMX_DXXX
 
 ## Prerequisites
 
-the Demo uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must install it in your system. Download it from: [https://materialdesignicons.com](https://materialdesignicons.com) or use the file already present in Fonts folder.
+The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must install it in your system. Download it from: [https://materialdesignicons.com](https://materialdesignicons.com) or use the file already present in Fonts folder.
 
 ## Getting started
 
