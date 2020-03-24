@@ -22,4 +22,4 @@ At TIconFontsSourceItem level you can define, for each source item of then Image
 **Implicit Methods:**
 
 ## Image Editor
-Actually there isn't a specific component editor: to define the ImageList you must use the object inspector and the Structure Editor do Add TIconFontsSourceItem, TIconFontMultiResBitmap and TIconFontBitmapItem.
+Actually there isn't a specific component editor: to define the ImageList properties you must use the object inspector and the Structure Editor do Add TIconFontsSourceItem, TIconFontMultiResBitmap and TIconFontBitmapItem.
