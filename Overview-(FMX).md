@@ -7,7 +7,7 @@ TIconFontsImageListFMX is an FMX component for Delphi derived from TCustomImageL
 
 The Component is available at "Ethea" page, after installing the run-time and design-time Packages located in \Packages\DXXX\IconFontsImageListFMX.dpk and \Packages\DXXX\dclIconFontsImageListFMX.dpk
 
-At component TIconFontsImageListFMX you can define:
+Into component TIconFontsImageListFMX you can define:
 * AutoSizeBitmaps (true/false) to obtain "dynamic" Bitmaps scaled for the requested components. If AutoSizeBitmaps is false it's possibile to build "static" Bitmaps with different Scale factors, as a normal ImageList that uses bitmap files.
 
 At TIconFontsSourceItem level you can define, for each source item of then ImageList:
@@ -17,9 +17,31 @@ At TIconFontsSourceItem level you can define, for each source item of then Image
 * FontIconDec: Character value in decimal (stored into dfm)
 * Character: Character value (not stored)
 * FontIconHex: Character value in hexadecimal (not stored)
-* Name (optional)
+* IconName (optional)
 
 **Implicit Methods:**
 
 ## Image Editor
-Actually there isn't a specific component editor: to define the ImageList properties you must use the object inspector and the Structure Editor do Add TIconFontsSourceItem, TIconFontMultiResBitmap and TIconFontBitmapItem.
+Actually there isn't a specific component editor: to define the IconFontImageList properties you must use the Object Inspector and the Structure Editor to Add TIconFontsSourceItem items, TIconFontMultiResBitmap and TIconFontBitmapItem items.
+
+## TIconFontsImageFMX component
+TIconFontsImageFMX is an FMX component for Delphi derived from TImage component, that auto-build icon using a collection a TIconFontFixedMultiResBitmap (derived from TFixedMultiResBitmap) to build bitmaps for different scale using Icon Fonts.
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png)
+
+At TIconFontsImageListFMX component level you don't have to set nothing.
+
+At TIconFontFixedBitmapItem level you can define, for each Scale:
+* FontName 
+* FontColor
+* Opacity
+* FontIconDec: Character value in decimal (stored into dfm)
+* Character: Character value (not stored)
+* FontIconHex: Character value in hexadecimal (not stored)
+* Size
+* IconName (optional)
+
+**Implicit Methods:**
+
+## Image Editor
+Actually there isn't a specific component editor: to define the IconFontImage properties: you must use the object inspector and the Structure Editor to define the TIconFontFixedMultiResBitmap and the TIconFontFixedBitmapItem items.
