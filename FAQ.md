@@ -1,4 +1,4 @@
-# FAQ
+# FAQ - Tips and tricks
 
 **Q. The components are free to use?**
 
