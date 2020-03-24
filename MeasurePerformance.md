@@ -1,6 +1,6 @@
 ## Measure Performance
 
-Opening the [Demo project](Demo)  you can test the performance of the component to build hundreds of Icons in a very fast way.
+Opening the [VCL Demo project](Demo-(VCL))  you can test the performance of the component to build hundreds of Icons in a very fast way.
 
 Try to rebuild Icons using the IconBuilder panel of the Main form: you can specify the amount of Icons to Build.
 
