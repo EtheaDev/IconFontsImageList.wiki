@@ -1,13 +1,14 @@
-## Deploy VCL application
+## Deploy VCL application (on Windows)
 
 You must deploy the Icon Fonts used in your application to the target machine, in two way:
 
-1) Install the font into machine during setup process
+1) Install the font into machine during setup process, so the Font is always available.
 
 2) Install the font on-the-fly, when the application need to use it.
 
 To do this, look at the Demo into the event handler "OnFontMissing" of the IconFontsImageList:
 
+```pascal
 procedure TMainForm.IconFontsImageListFontMissing(const AFontName: string);
 var
   LFontFileName: string;
@@ -32,3 +33,4 @@ begin
         [AFontName]), mtError, [mbOK], 0);
   end;
 end;
+```
