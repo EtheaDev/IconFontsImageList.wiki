@@ -12,7 +12,7 @@
 * [Demo Project (FMX)](Demo-(FMX))
   * [Demo for TIconFontImageFMX](TIconFontImageFMX-Demo)
   * [Demo for TIconFontsImageListFMX](TIconFontsImageListFMX-Demo)
-* Deploy of the application
+* [Deploy of the application](Deploy-Applications)
   * [Deploy VCL](Deploy-VCL)
   * [Deploy FMX/Mobile](Deploy-FMX)
 * [FAQ](FAQ)
