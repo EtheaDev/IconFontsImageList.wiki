@@ -1,0 +1,34 @@
+## Deploy VCL application
+
+You must deploy the Icon Fonts used in your application to the target machine, in two way:
+
+1) Install the font into machine during setup process
+
+2) Install the font on-the-fly, when the application need to use it.
+
+To do this, look at the Demo into the event handler "OnFontMissing" of the IconFontsImageList:
+
+procedure TMainForm.IconFontsImageListFontMissing(const AFontName: string);
+var
+  LFontFileName: string;
+begin
+  inherited;
+  //The "material design web-font is not installed into system: load and install now from disk
+  LFontFileName := ExtractFilePath(Application.ExeName)+'..\Fonts\materialdesignicons-webfont.ttf';
+  if FileExists(LFontFileName) then
+  begin
+    {$IFNDEF D2010+}
+    AddFontResource(PChar(LFontFileName));
+    {$ELSE}
+    AddFontResource(PWideChar(LFontFileName));
+    {$ENDIF}
+    SendMessage(HWND_BROADCAST, WM_FONTCHANGE, 0, 0);
+  end
+  else
+  begin
+    //If the font file is not available
+    MessageDlg(Format('Warning: "%s" font is not present in your system!'+sLineBreak+
+      'Please download at https://materialdesignicons.com and install it, because this demo is based on this font.',
+        [AFontName]), mtError, [mbOK], 0);
+  end;
+end;
