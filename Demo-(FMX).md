@@ -2,5 +2,5 @@ Using the two Demo projects "IconFontsImageListDemoFMX" and "IconFontsImageDemo"
 
 Look at:
 
-IconFontsImageList demo
-IconFontImage demo
+  * [Demo for TIconFontImageFMX](TIconFontImageFMX-Demo)
+  * [Demo for TIconFontsImageListFMX](TIconFontsImageListFMX-Demo)
