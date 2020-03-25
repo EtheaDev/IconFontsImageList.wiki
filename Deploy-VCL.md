@@ -6,7 +6,7 @@ You must deploy the Icon Fonts used in your application to the target machine, i
 
 2) Install the font on-the-fly, when the application need to use it.
 
-To do this, look at the Demo into the event handler "OnFontMissing" of the IconFontsImageList:
+To do this, look at the [Demo Project](Demo-(VCL)) into the event handler "OnFontMissing" of the IconFontsImageList:
 
 ```pascal
 procedure TMainForm.IconFontsImageListFontMissing(const AFontName: string);
