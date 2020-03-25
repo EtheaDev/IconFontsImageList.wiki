@@ -44,3 +44,5 @@ Setting "Size" resize all Icons at new size: you cannot have icons in different 
 
 ## Advanced Image Editor
 At design time is very easy to build the Icons using the [Advanced Image Editor](Image-Editor) supplied with the component.
+
+Look how to use the component with the [Demo Project (VCL)](Demo-(VCL))
