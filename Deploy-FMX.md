@@ -26,6 +26,10 @@ You must deploy the Icon Fonts used in your application to the target windows ma
 ```
 
 We are using the font family name (Material Design Icons) to lookup the corresponding TTF file (beware name should match case sensitively).
+* References: 
+  - http://firemonkeyblog.blogspot.com/2014/12/using-custom-fonts-in-android-delphi.html
+  - http://www.fmxexpress.com/custom-true-type-fonts-on-android-with-delphi-xe5-and-xe6-firemonkey/
+
 
 
 ## Deploy FMX application (on iOS)
