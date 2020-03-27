@@ -5,7 +5,7 @@ Actual official version 1.4 (VCL) and First beta (FMX)
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
 IconFontsImageList (VCL & FMX) are free Open-source components to simplify use of icons in a Delphi application using Icon Fonts (known also as Web Fonts), such the beautiful collection of "material design icons":
-[https://material.io/resources/icons/](https://material.io/resources/icons/)
+[http://materialdesignicons.com/](http://materialdesignicons.com/)
 
 The Delphi versions supported by the VCL version starts from Delphi 7 to actual version.
 
