@@ -17,9 +17,9 @@ and some default values if not defined at Item level:
 * MaskColor
 
 At item level you can define:
-* Character: Unicode char (not stored)
-* FontIconDec: Character value in decimal (stored in dfm)
-* FontIconHex: Character value in hexadecimal (not stored)
+* Character: WideString (with support of surrogate pair) (not stored)
+* FontIconDec: Icon value in decimal (stored in dfm)
+* FontIconHex: Icon value in hexadecimal (not stored)
 * IconName (optional)
 * FontName (if different from default)
 * FontColor (if different from default)
