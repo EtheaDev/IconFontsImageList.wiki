@@ -8,15 +8,18 @@ TIconFontsImageListFMX is an FMX component for Delphi derived from TCustomImageL
 The Component is available at "Ethea" page, after installing the run-time and design-time Packages located in \Packages\DXXX\IconFontsImageListFMX.dpk and \Packages\DXXX\dclIconFontsImageListFMX.dpk
 
 Into component TIconFontsImageListFMX you can define:
-* AutoSizeBitmaps (true/false) to obtain "dynamic" Bitmaps scaled for the requested components. If AutoSizeBitmaps is false it's possibile to build "static" Bitmaps with different Scale factors, as a normal ImageList that uses bitmap files.
+* AutoSizeBitmaps (default true) to obtain "dynamic" Bitmaps scaled for the requested components. If AutoSizeBitmaps is false it's possibile to build "static" Bitmaps with different Scale factors, as a normal ImageList that uses bitmap files.
+* FontName (default for any source Items)
+* FontColor (default for any source Items)
+* Opacity (default for any source Items)
 
 At TIconFontsSourceItem level you can define, for each source item of the ImageList:
-* FontName 
-* FontColor
-* Opacity
-* FontIconDec: Character value in decimal (stored into dfm)
-* Character: Character value (not stored)
-* FontIconHex: Character value in hexadecimal (not stored)
+* FontName (if different by ImageList FontName)
+* FontColor (if different by ImageList FontColor)
+* Opacity (if different by ImageList Opacity)
+* FontIconDec: Icon value in decimal (stored into dfm)
+* Character: WideString (with support of surrogate pair) (not stored)
+* FontIconHex: Icon value in hexadecimal (not stored)
 * IconName (optional)
 
 **Implicit Methods:**
