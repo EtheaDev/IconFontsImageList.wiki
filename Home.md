@@ -4,7 +4,7 @@ Actual official version 1.5 (VCL) and 1.0 (FMX)
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
-Now with full support also for [Icon Fonts with surrogate pair](Icon-Fonts-with-surrogate-pair)!
+Now with full support also for [Fonts collections with surrogate pair characters](Icon-Fonts-with-surrogate-pair)!
 
 The Delphi versions supported by the VCL version starts from Delphi 7 to actual version.
 
