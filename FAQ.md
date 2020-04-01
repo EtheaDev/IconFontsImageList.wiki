@@ -14,7 +14,8 @@ A. Yes, it's completely free of use, under Apache license version 2.0. You can f
 
 **Q. Which Delphi version is supported?**
 
-A. The VCL component works from Delphi 7 to current version. The FMX component works from Delphi 10.1 to current. Some Delphi version don't have corresponding package, but you can use a similar package of another version. You can also try to recompile FMX version with early versions of Delphi.
+A. The VCL component works from Delphi 7 to current version. The FMX component works from Delphi 10.1 to current. For some Delphi versions you don't have corresponding package, but you can use a similar package of another version. You can also try to recompile FMX version with early versions of Delphi: we provide only packages from Delphi 10.3.
+For non-unicode Delphi version (Like Delphi 7) you cannot use characters with "surrogate pairs".
 
 ***
 
