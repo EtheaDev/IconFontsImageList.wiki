@@ -1,5 +1,9 @@
 # IconFonts Char Map
 
+From the [advanced Image Editor](Image-Editor), now you can open the custom CharMap form (built on IconFontsImageList component itself):
+
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsCharMap.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsCharMap.jpg)
 
-You can use the embedded IconFonts CharMap to show all the icons present into a Font and easily select them into your ImageList.
+Into this IconFonts CharMap you can see all of the available Icons included in any Font installed, and easily select them into your ImageList.
+
+Press Ctrl+Click to collect the icons, then close with the "OK" button to import them into your IconFonts ImageList.
