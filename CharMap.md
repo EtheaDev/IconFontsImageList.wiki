@@ -7,3 +7,5 @@ From the [advanced Image Editor](Image-Editor), now you can open the custom Char
 Into this IconFonts CharMap you can see all of the available Icons included in any Font installed, and easily select them into your ImageList.
 
 Press Ctrl+Click to collect the icons, then close with the "OK" button to import them into your IconFonts ImageList.
+
+Look here to see how [import Icons with the "CharMap" in five steps.](ImportFromFont)
