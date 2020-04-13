@@ -3,7 +3,7 @@
 * [Overview of the VCL component](Overview-(VCL))
   * [The Advanced Image Editor](Image-Editor)
   * [The CharMap](CharMap)
-  * [Import Icons withe the "CharMap"](ImportFromFont)
+  * [Import Icons with the "CharMap"](ImportFromFont)
 * [Overview of the FMX component](Overview-(FMX)) 
   * [Usage of the component](Usage)
 * [Demo Project (VCL)](Demo-(VCL))
