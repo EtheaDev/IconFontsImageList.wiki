@@ -10,6 +10,6 @@ In this figure you can see the steps to import Icons:
 
 2) Click to "Show Char Map..." button to open the window to navigate into fonts installed and show any Icon present.
 
-To select the desired font and the desired icons (3), you can **Select** and **Copy** (5) the characters bu clicking Ctrl-Click.
+Then select the desired font and the desired icons (3), click Ctrl+Click to **collect** them (4) in the EditBox.
 
-6) Then press **OK** from CharMap to import selected Incons.
+5) Then press **OK** from CharMap to import selected Icons into your ImageList.
