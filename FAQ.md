@@ -27,7 +27,7 @@ A. Yes or no, it depends by the use of the component: if you don't need to resiz
 
 **Q. Can I mix different Icon Fonts in the same ImageList?**
 
-A. Yes, in the VCL version you can define at component level the default font (and color) you want to use for every icons or you can specify the font name and the icon color on a specific item, look at this image:
+A. Yes, both in the VCL and FMX versions you can define at component level the default font (and color) you want to use for every icons or you can specify the font name and the icon color on a specific item, look at this image that shows the Editor (for VCL only):
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MixedFonts.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MixedFonts.jpg)
 
