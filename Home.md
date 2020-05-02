@@ -12,11 +12,13 @@ In this repository you can find all the sources of components and some demos.
 
 Full support for [Fonts collections with surrogate pair characters](Icon-Fonts-with-surrogate-pair) and a complete CharMap form (VCL only) to show and collect icons more easily: [look here for more informations](https://github.com/EtheaDev/IconFontsImageList/wiki/CharMap).
 
+## Preview ##
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
+
 ## Video tutorial (italian only)
 
+Watch this video tutorial on Youtube:
 [![Watch the video](https://img.youtube.com/vi/7qbPQSn2qvM/maxresdefault.jpg)](https://youtu.be/7qbPQSn2qvM)
-
-![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
 
 ## Quick overview of IconFontsImageList VCL Version ##
 
