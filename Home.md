@@ -1,17 +1,17 @@
 ## Welcome to the IconFontsImageList guide (VCL & FMX)
 
-Actual official version 1.6 (VCL) and 1.0 (FMX)
+Actual official version 1.7 (VCL) and 1.0 (FMX)
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
-
-Now with full support also for [Fonts collections with surrogate pair characters](Icon-Fonts-with-surrogate-pair) and a complete CharMap form (VCL only) to show and collect icons more easily: [look here for more informations](https://github.com/EtheaDev/IconFontsImageList/wiki/CharMap).
-
 
 The Delphi versions supported by the VCL version starts from Delphi 7 to actual version.
 
 The Delphi versions supported by the FMX version starts from Delphi 10.1 Berlin.
 
 In this repository you can find all the sources of components and some demos.
+
+Full support for [Fonts collections with surrogate pair characters](Icon-Fonts-with-surrogate-pair) and a complete CharMap form (VCL only) to show and collect icons more easily: [look here for more informations](https://github.com/EtheaDev/IconFontsImageList/wiki/CharMap).
+
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
 
