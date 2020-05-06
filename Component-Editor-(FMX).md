@@ -1,5 +1,7 @@
 # Advanced Component Editor (FMX)
 
+You can set IconFontsImageList properties using the classic Delphi Object inspector, in combination with the collection editor and the Structure editor, but it's most simple to use the advanced Image Editor supplied: double-click to the component to open the component editor as you can do with any Delphi component.
+
 ## Operations ##
 In this figure you can see the advanced component editor for FMX version of IconFontsImageList:
 
