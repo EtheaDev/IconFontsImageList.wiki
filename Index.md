@@ -6,7 +6,7 @@
   * [Import Icons with the "CharMap"](ImportFromFont)
 * [Overview of the FMX component](Overview-(FMX)) 
   * [The Advanced Component Editor](Component-Editor-(FMX))
-  * [Usage of the component](Usage)
+  * [Usage of the component](Usage-(VCL))
 * [Demo Project (VCL)](Demo-(VCL))
   * [Resize icons](ResizeIcons)
   * [Change icons color](ChangeIconsColor)
