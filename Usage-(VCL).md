@@ -1,4 +1,4 @@
-# Usage of the component
+# Usage of the VCL component
 
 ## Define component at design-time
 
