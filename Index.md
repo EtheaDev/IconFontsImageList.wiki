@@ -1,12 +1,13 @@
 ## Index
 
 * [Overview of the VCL component](Overview-(VCL))
+  * [Usage of the component](Usage-(VCL))
   * [The Advanced Component Editor](Component-Editor-(VCL))
   * [The CharMap](CharMap)
   * [Import Icons with the "CharMap"](ImportFromFont)
 * [Overview of the FMX component](Overview-(FMX)) 
   * [The Advanced Component Editor](Component-Editor-(FMX))
-  * [Usage of the component](Usage-(VCL))
+  * [Usage of the component](Usage-(FMX))
 * [Demo Project (VCL)](Demo-(VCL))
   * [Resize icons](ResizeIcons)
   * [Change icons color](ChangeIconsColor)
