@@ -47,7 +47,7 @@ If you are building an High-DPI enabled application, the component resize itself
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif)
 
-In the FMX version you can set the AutoSizeBitmap property to produce scaled bitmap required by the GUI for every component that uses your ImageList.
+A. In the FMX you don't need to write nothing: if you are using the AutoSizeBitmap property the ImageList produces scaled bitmap required by the GUI for every component that uses it.
 
 **Q. Can I change color of icons according to the active VCL Style at runtime?**
 
