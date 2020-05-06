@@ -66,4 +66,6 @@ Notice than the "Delete" and the "Android Head" Icons uses a specific color.
 
 In the [Demo](Demo) supplied you can see the features in action...
 
+Discover the [component properties and methods here](Overview-(VCL))
+
 *StoreBitmap is available only from Delphi 10.3 version: in previous versions the component always stores the Bitmap into dfm.
