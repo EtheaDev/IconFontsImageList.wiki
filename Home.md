@@ -38,7 +38,7 @@ Resize Icons at any pixel size is very simple:
 
 ## Quick overview of IconFontsImageListFMX and IconFontImageFMX ##
 
-Use the advanced Component Editor (FMX) to easily create your Font Icons, from different Fonts:
+Use the [advanced Component Editor (FMX)](Component-Editor-(FMX)) to easily create your Font Icons, from different Fonts, and automatically synchronize source and destination icon collection:
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorFMX.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorFMX.jpg)
 
