@@ -39,8 +39,8 @@ At the center of the editor you can see a preview of the icons in the collection
 
 ### Mix Icon fonts with different Fonts ###
 
-You can also specify a different Font on every single icon, so you can use different Fonts to build your icons.
+You can also specify a different Font or Color on every single icon, so you can use different Fonts to build your icons.
 
 ### Build multiple Icons from Font ###
 
-Using the bottom panel named "IconBuilder" to simply build icons from a range of values (in Hexadecimal) then press the "Build by Hex.N." button.
+Using the bottom panel named "IconBuilder" you can simply build icons from a range of values (in Hexadecimal) as you can see in the figure.
