@@ -1,7 +1,7 @@
 ## Index
 
 * [Overview of the VCL component](Overview-(VCL))
-  * [The Advanced Image Editor](Component-Editor-(VCL))
+  * [The Advanced Component Editor](Component-Editor-(VCL))
   * [The CharMap](CharMap)
   * [Import Icons with the "CharMap"](ImportFromFont)
 * [Overview of the FMX component](Overview-(FMX)) 
