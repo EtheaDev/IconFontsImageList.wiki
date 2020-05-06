@@ -13,6 +13,8 @@ In this repository you can find all the sources of components and some demos.
 Full support for [Fonts collections with surrogate pair characters](Icon-Fonts-with-surrogate-pair) and a complete CharMap form (VCL only) to show and collect icons more easily: [look here for more informations](https://github.com/EtheaDev/IconFontsImageList/wiki/CharMap).
 
 ## Preview ##
+
+This image shows the component editor and the CharMap (VCL version)
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
 
 ## Video tutorial (italian only)
@@ -22,7 +24,7 @@ Watch this video tutorial on Youtube:
 
 ## Quick overview of IconFontsImageList VCL Version ##
 
-Use the advanced Component Editor to easily create your Font Icons, from different Fonts:
+Use the advanced Component Editor (VLC) to easily create your Font Icons, from different Fonts:
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg)
 
@@ -35,6 +37,10 @@ Resize Icons at any pixel size is very simple:
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif)
 
 ## Quick overview of IconFontsImageListFMX and IconFontImageFMX ##
+
+Use the advanced Component Editor (FMX) to easily create your Font Icons, from different Fonts:
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorFMX.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorFMX.jpg)
 
 For FMX you can use two components: TIconFontsImageListFMX and TIconFontImageFMX.
 
