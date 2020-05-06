@@ -14,7 +14,7 @@ Drop the component into your Form or Datamodule, and define the size of the Icon
 
 Then fill the IconFontsItems collection with the characters used to build the Icons into the ImageList. If you don't specify FontName, FontColor, MaskColor the Icons will be generated using the default values of the IconFontsImageList. The IconName is optional but can help you reading the dfm, in version control operation or to obtain ImageIndex of the Icon by name.
 
-You can do that also with the [Advanced Image Editor](Image-Editor).
+You can do that also with * [The Advanced Component Editor](Component-Editor-(VCL)).
 
 Notice that if you set True to StoreBitmap, then the Icons are stored directly into dfm so the component don't need to rebuild Icons from Collection definitions.
 
