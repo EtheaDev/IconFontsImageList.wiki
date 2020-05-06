@@ -42,6 +42,7 @@ Notice that no bitmaps are stored into dfm but only the definitions to build the
         IconName = 'Login'
         FontName = 'Material Design Icons'
         FontIconDec = 61445
+        FontColor = claRed
         Opacity = 1.000000000000000000
       end
       item
