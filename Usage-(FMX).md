@@ -87,6 +87,8 @@ Notice that no bitmaps are stored into dfm but only the definitions to build the
     Top = 144
   end
 ```
+Notice than the "Login" Icon uses a specific color.
+
 In the [Demo](Demo-(FMX)) supplied you can see the features in action...
 
 Discover the [component properties and methods here](Overview-(FMX))
