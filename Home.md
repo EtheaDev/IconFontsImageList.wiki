@@ -24,7 +24,7 @@ Watch this video tutorial on Youtube:
 
 ## Quick overview of IconFontsImageList VCL Version ##
 
-Use the [advanced Component Editor (VLC)](Component-Editor-(VLC)) to easily create your Font Icons, from different Fonts:
+Use the [advanced Component Editor (VLC)](Component-Editor-(VCL)) to easily create your Font Icons, from different Fonts:
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg)
 
