@@ -27,11 +27,13 @@ A. Yes or no, it depends by the use of the component: if you don't need to resiz
 
 **Q. Can I mix different Icon Fonts in the same ImageList?**
 
-A. Yes, both in the VCL and FMX versions you can define at component level the default font (and color) you want to use for every icons or you can specify the font name and the icon color on a specific item, look at this image that shows the Editor (for VCL only):
+A. Yes, both in the VCL and FMX versions you can define at component level the default font (and color) you want to use for every icons or you can specify the font name and the icon color on a specific item, look at this image that shows the VCL component Editor:
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MixedFonts.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MixedFonts.jpg)
 
-In the FMX version you can define at ItemSource level the attributes (Font, name and color).
+You can also do it in the FMX component Editor:
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorFMX.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorFMX.jpg)
 
 **Q. Can I resize the icons at run-time?**
 
@@ -45,7 +47,7 @@ If you are building an High-DPI enabled application, the component resize itself
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif)
 
-In the FMX version you can set the AutoSize property to produce scaled bitmap required by the GUI.
+In the FMX version you can set the AutoSizeBitmap property to produce scaled bitmap required by the GUI for every component that uses your ImageList.
 
 **Q. Can I change color of icons according to the active VCL Style at runtime?**
 
