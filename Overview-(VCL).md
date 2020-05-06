@@ -42,7 +42,7 @@ At item level you can define:
 Setting "FontName", "FontColor" or "MaskColor" updates all attributes of any item with no specific value assigned.
 Setting "Size" resize all Icons at new size: you cannot have icons in different size in the same IconFontImageList.
 
-## Advanced Image Editor
-At design time is very easy to build the Icons using the [Advanced Image Editor](Image-Editor) supplied with the component.
+## Advanced Component Editor
+At design time is very easy to build the Icons using the   * [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
 
 Look how to use the component with the [Demo Project (VCL)](Demo-(VCL))
