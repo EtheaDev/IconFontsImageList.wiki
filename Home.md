@@ -17,6 +17,9 @@ Full support for [Fonts collections with surrogate pair characters](Icon-Fonts-w
 This image shows the component editor and the CharMap (VCL version)
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/Sample.jpg)
 
+This image shows the demo and the component editor (FMX version)
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/SampleFMX.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/SampleFMX.jpg)
+
 ## Video tutorial (italian only)
 
 Watch this video tutorial on Youtube:
