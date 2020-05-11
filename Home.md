@@ -4,9 +4,9 @@ Actual official version 1.7 (VCL) and 1.2 (FMX)
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
-The VCL component is compatible to Delphi versions starting from Delphi 7 to actual version.
+The VCL component is compatible with Delphi versions starting from Delphi 7 to actual version.
 
-The FMX components are compatible to Delphi versions starting from Delphi 10.1 Berlin.
+The FMX components are compatible with Delphi versions starting 10.1 to actual version.
 
 In this repository you can find all the sources of components and some demos.
 
