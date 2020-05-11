@@ -16,7 +16,7 @@ You can find more Icon Fonts free to use in the web.
 
 **Q. Which Delphi version is supported?**
 
-A. The VCL component works from Delphi 7 to current version. The FMX component works from Delphi 10.1 to current. For some Delphi versions you don't have corresponding package, but you can use a similar package of another version. You can also try to recompile FMX version with early versions of Delphi: we provide only packages from Delphi 10.3.
+A. The VCL component works from Delphi 7 to current version. The FMX component works from Delphi 10.1 to current. For some Delphi versions you there isn't the specific package in the repo, but you can start with a package of a similar Delphi version. You can also try to recompile FMX version with early versions of Delphi: we provide only packages from Delphi 10.1.
 For non-unicode Delphi version (Like Delphi 7) you cannot use characters with "surrogate pairs".
 
 ***
