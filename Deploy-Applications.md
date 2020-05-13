@@ -7,7 +7,7 @@ There are different strategies about deploying Fonts, based on the deployment pl
   * [Deploy VCL](Deploy-VCL)
   * [Deploy FMX/Mobile](Deploy-FMX)
 
-The Demos uses the *Material Design Icons Desktop.ttf* Font: you must install this file to run the Demos.
+The Demos uses the **Material Design Icons Desktop.ttf** Font: you must install this file to run the Demos.
 
 **PREVIEW**
 
