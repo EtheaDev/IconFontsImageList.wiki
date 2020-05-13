@@ -55,11 +55,11 @@ You can use any "Icon Font": remember to deploy them with you app and install th
 
 ## Prerequisites
 
+The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must install it in your system. 
+
 **WARNING:**
 
-The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must install it in your system. Install in your system this font if you want to run correctly the demos.
-
-The last release of this Font is available in the project: [https://materialdesignicons.com](https://materialdesignicons.com) but can be different at mapping level from Char to corresponding Icon because they changed frequently the phisical position of the icons into the Font.
+Take care of different versions of same Font, as explained into Deployment section.
 
 ## Installation
 
