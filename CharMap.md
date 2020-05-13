@@ -9,3 +9,6 @@ Into this IconFonts CharMap you can see all of the available Icons included in a
 Press Ctrl+Click to collect the icons, then close with the "OK" button to import them into your IconFonts ImageList.
 
 Look here to see how [import Icons with the "CharMap" in five steps.](ImportFromFont)
+
+** WARNING **
+With the new Font provided **Material Design Icons Desktop.ttf** you must click to Show "surrogate pairs Icons" to see the available icons, because they where moved to another position/Char.
