@@ -7,16 +7,18 @@ There are different strategies about deploying Fonts, based on the deployment pl
   * [Deploy VCL](Deploy-VCL)
   * [Deploy FMX/Mobile](Deploy-FMX)
 
-The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font ver.4.5.95, so to correct run and test them you must install the file present in the **Demo/Fonts** folder.
+The Demos uses the *Material Design Icons Desktop.ttf* Font: you must install this file to run the Demos.
+
+**PREVIEW**
+
+In the same folder you can find a very useful preview of the icons present in the font opening the cheatsheet.html file.
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesignIconsDesktopPreview.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesignIconsDesktopPreview.jpg)
 
 **WARNING:**
 
-The last release of this Font is available in the project: [https://materialdesignicons.com](https://materialdesignicons.com) but can be different at mapping level "Char-to-Icon" because they changed frequently the phisical position of the icons into the ttf Font released. 
+Notice that the last release of this file is available in the project: [https://github.com/Templarian/MaterialDesign-Font](https://github.com/Templarian/MaterialDesign-Font) and it's always aligned with the Web-Font, but had a different filename. In our project we renamed the "filename" with the same "font name", necessary to Deploy FMX apps.
 
-If you want to use a different version of the font, take care to Deploy the correct version of materialdesignicons-webfont.ttf file.
+Old Demos before 1.8 VCL and 1.3 (FMX) uses and old file named "materialdesingicons-webfont.ttf" that is deprecated because the mapping from Char to Icons is changed into original project.
 
-**EXAMPLE WITH PREVIEW**
-
-In the Root\Font folder you can find different versions of the same "materialdesignicons-webfont" font with a very useful utility to "Preview" the icons available in a specific version, like this:
-
-![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesign-Webfont-Preview.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesign-Webfont-Preview.jpg)
+It is recommended to upgrade your application to use the new file provided!
