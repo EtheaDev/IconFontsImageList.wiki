@@ -53,6 +53,14 @@ With TIconFontImageFMX you can use a single Font Icon into a Image component wit
 
 You can use any "Icon Font": remember to deploy them with you app and install them into the device.
 
+## Prerequisites
+
+**WARNING:**
+
+The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must install it in your system. Install in your system this font if you want to run correctly the demos.
+
+The last release of this Font is available in the project: [https://materialdesignicons.com](https://materialdesignicons.com) but can be different at mapping level from Char to corresponding Icon because they changed frequently the phisical position of the icons into the Font.
+
 ## Installation
 
 Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of your Delphi version located in: IconFontsImageList\Packages\DXXX. For Delphi7 the file to open is "IconFontsImageListPackage.bpg".
@@ -60,10 +68,6 @@ Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of 
 Build RunTime package: IconFontsImageList_DXXX and IconFontsImageListFMX_DXXX
 
 Install DesignTime package: dclIconFontsImageList_DXXX and dclIconFontsImageListFMX_DXXX
-
-## Prerequisites
-
-The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must install it in your system. Download it from: [https://materialdesignicons.com](https://materialdesignicons.com) or use the file already present in Fonts folder.
 
 ## Getting started
 
