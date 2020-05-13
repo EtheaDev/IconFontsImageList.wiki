@@ -8,7 +8,7 @@ A. Yes, they are completely free of use, under Apache license version 2.0.
 
 **Q. The MaterialDesignIcons font used in the demos is free to use?**
 
-A. Yes, it's completely free of use, under Apache license version 2.0: download it from here: [https://materialdesignicons.com](https://materialdesignicons.com).
+A. Yes, it's completely free of use, under Apache license version 2.0: download it from here: [https://github.com/Templarian/MaterialDesign-Font](https://github.com/Templarian/MaterialDesign-Font).
 
 You can find more Icon Fonts free to use in the web. 
 
