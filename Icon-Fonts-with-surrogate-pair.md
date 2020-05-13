@@ -4,3 +4,4 @@ With version 1.5 (VCL) and 1.0 (FMX) is also possible to use special icons store
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsSurrogatePair.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsSurrogatePair.jpg)
 
+With the new versione of the font file named *Material Design Icons Desktop.ttf* all the icons present in the old font file *materialdesignicons-webfont.ttf* where "moved" to the "surrogate pair" range!
