@@ -59,7 +59,7 @@ The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must inst
 
 **WARNING:**
 
-Take care of different versions of same Font, as explained into Deployment section.
+Take care of different versions of same Font, as explained here: [Deploy of the application](Deploy-Applications).
 
 ## Installation
 
