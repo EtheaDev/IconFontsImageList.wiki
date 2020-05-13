@@ -27,11 +27,10 @@ Notice that no bitmaps are stored into dfm but only the definitions to build the
         MultiResBitmap.LoadSize = 0
         MultiResBitmap = <
           item
-            Size = 120
+            Size = 113
           end>
-        IconName = 'mdi-account'
-        FontName = 'Material Design Icons'
-        FontIconDec = 61444
+        IconName = 'account'
+        FontIconDec = 983044
         Opacity = 1.000000000000000000
       end
       item
@@ -39,35 +38,33 @@ Notice that no bitmaps are stored into dfm but only the definitions to build the
           item
             Size = 96
           end>
-        IconName = 'Login'
-        FontName = 'Material Design Icons'
-        FontIconDec = 61445
+        IconName = 'account-alert'
+        FontIconDec = 983045
         FontColor = claRed
         Opacity = 1.000000000000000000
       end
       item
         MultiResBitmap = <
           item
-            Size = 297
+            Size = 294
           end>
-        IconName = 'User'
-        FontName = 'Material Design Icons'
-        FontIconDec = 61448
+        IconName = 'account-check'
+        FontIconDec = 983048
         Opacity = 1.000000000000000000
       end>
     Destination = <
       item
         Layers = <
           item
-            Name = 'mdi-account'
-            SourceRect.Right = 120.000000000000000000
-            SourceRect.Bottom = 120.000000000000000000
+            Name = 'account'
+            SourceRect.Right = 113.000000000000000000
+            SourceRect.Bottom = 113.000000000000000000
           end>
       end
       item
         Layers = <
           item
-            Name = 'Login'
+            Name = 'account-alert'
             SourceRect.Right = 96.000000000000000000
             SourceRect.Bottom = 96.000000000000000000
           end>
@@ -75,19 +72,19 @@ Notice that no bitmaps are stored into dfm but only the definitions to build the
       item
         Layers = <
           item
-            Name = 'User'
-            SourceRect.Right = 297.000000000000000000
-            SourceRect.Bottom = 297.000000000000000000
+            Name = 'account-check'
+            SourceRect.Right = 294.000000000000000000
+            SourceRect.Bottom = 294.000000000000000000
           end>
       end>
-    FontName = 'Material Design Icons'
+    FontName = 'Material Design Icons Desktop'
     FontColor = claBlack
     Opacity = 1.000000000000000000
     Left = 208
     Top = 144
   end
 ```
-Notice than the "Login" Icon uses a specific color.
+Notice than the "account-alert" Icon uses a specific color.
 
 In the [Demo](Demo-(FMX)) supplied you can see the features in action...
 
