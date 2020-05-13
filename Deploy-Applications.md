@@ -17,3 +17,4 @@ If you want to use a different version of the font, take care to Deploy the corr
 
 In the Root\Font folder you can find different versions of the same "materialdesignicons-webfont" font with a very useful utility to "Preview" the icons available in a specific version, like this:
 
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesign-Webfont-Preview.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesign-Webfont-Preview.jpg)
