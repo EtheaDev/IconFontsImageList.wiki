@@ -9,6 +9,8 @@ There are different strategies about deploying Fonts, based on the deployment pl
 
 The Demos uses the **Material Design Icons Desktop.ttf** Font file: you must install this file to run the Demos.
 
+Only the Demos for Delphi 7 and Delphi 2010 uses the old font **materialdesignicons-webfont.ttf** because this font had Icons in lower position from "Surrogate Pair" value.
+
 **PREVIEW**
 
 In the same folder you can find a very useful preview of the icons present in the font opening the **cheatsheet.html** file.
