@@ -72,7 +72,7 @@ If you leave StoreBitmap* false, the dfm contains only Collection definitions.
 ```
 Notice than the "delete" and the "android" Icons uses a specific color.
 
-In the [Demo](Demo) supplied you can see the features in action...
+In the [Demo](Demo-(VCL)) supplied you can see the features in action...
 
 Discover the [component properties and methods here](Overview-(VCL))
 
