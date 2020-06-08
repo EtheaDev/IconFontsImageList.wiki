@@ -2,7 +2,7 @@
 
 ![Delphi 10.4 Sydney Support](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/SupportingDelphi.jpg)
 
-Actual official version 1.10 (VCL) and 1.5 (FMX)
+## Actual official version 1.10 (VCL) and 1.5 (FMX)
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
