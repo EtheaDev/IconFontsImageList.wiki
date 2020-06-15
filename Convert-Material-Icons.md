@@ -7,3 +7,6 @@ Form context-menu of component, select option _"Convert from "Material Design Ic
 The component automatically convert the old icons property "FontIconDec" with the new value and changes the FontName property to the new one.
 
 Remeber to install the new font, present in Demo\Font folder named: "Material Design Icons Desktop.ttf".
+
+This font is available here:
+[github.com/Templarian/MaterialDesign-Font](https://github.com/Templarian/MaterialDesign-Font)
