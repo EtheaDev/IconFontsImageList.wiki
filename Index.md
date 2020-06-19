@@ -4,7 +4,7 @@
   * [Usage of the component](Usage-(VCL))
   * [The Advanced Component Editor](Component-Editor-(VCL))
   * [The CharMap](CharMap)
-  * [Support for GDI+](GDI+)
+  * [Support for GDI+](GDI)
   * [Import Icons with the "CharMap"](ImportFromFont)
 * [Overview of the FMX component](Overview-(FMX)) 
   * [Usage of the component](Usage-(FMX))
