@@ -6,6 +6,7 @@ See How-To:
 * [Resize Icons](ResizeIcons)
 * [Change Icons Color](ChangeIconsColor)
 * [Measure Performance](MeasurePerformance)
+* [Resize IconImage](ResizeIconImage)
 
 
 
