@@ -1,11 +1,14 @@
 # Overview of the VCL component
 
-## Properties
+## TIconFontsImageList component
+
 TIconFontsImageList is a VCL component for Delphi derived from TImageList component, that auto-build icons using a collection of TIconFontsImageListItems.
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
 The Component is available at "Ethea" page, after installing the design-time Package located in \Packages\DXXX\dclIconFontsImageList.dpk
+
+### Properties
 
 At component level you can define:
 * Size (in pixel) of the icons
@@ -25,7 +28,7 @@ At item level you can define:
 * FontColor (if different from default)
 * MaskColor (if different from default)
 
-## Methods
+### Methods
 **Method available for single Icon:**
 * AddIcon
 * Delete
@@ -42,7 +45,33 @@ At item level you can define:
 Setting "FontName", "FontColor" or "MaskColor" updates all attributes of any item with no specific value assigned.
 Setting "Size" resize all Icons at new size: you cannot have icons in different size in the same IconFontImageList.
 
-## Advanced Component Editor
+### Advanced Component Editor
 At design time is very easy to build the Icons using the   * [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
+
+## TIconFontImage component
+TIconFontImage is a VCL component for Delphi derived from TImage component, to easily show a single Icon at any resolution.
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png)
+
+You can use the component linked to an IconFontsImageList, using "ImageIndex" property, or you can specify all the Icon properties.
+
+## Properties
+### With an ImageList:
+* ImageList (TIconFontsImageList)
+* ImageIndex
+
+### Without an ImageList:
+* FontName 
+* FontColor
+* Opacity (from 255 to 0: default 255)
+* DisabledFactor (255 to 0: default 100)
+* FontIconDec: Character value in decimal (stored into dfm)
+* Character: Character value (not stored)
+* FontIconHex: Character value in hexadecimal (not stored)
+* Width
+* Height
+* IconName (optional)
+* Stretch
+* Center
 
 Look how to use the component with the [Demo Project (VCL)](Demo-(VCL))
