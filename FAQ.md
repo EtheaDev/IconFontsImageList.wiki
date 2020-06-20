@@ -60,3 +60,8 @@ UpdateIconFontsColorByStyle(IconFontsImageList);
 The imagelist redraw all the Icons with a color compatible with the active VCLStyle!
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif)
+
+**Q. The component uses GDI+ for rendering the icons?**
+
+A. Yes, if you are using a Delphi version from XE6 to actual the icons are rendered with GDI+: look at the differences:
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/GDI+compare.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/GDI+compare.png)
