@@ -7,6 +7,10 @@
 | ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png) | **IconFontsImageList is an extended ImageList for Delphi (VCL+FMX) to simplify use of Icon Fonts (resize, color, grayscale and more...)** |
 | ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageComponentIcon.png) | **IconFontsImage is an extended Image component for Delphi (VCL+FMX) to show any Icon Font directly or included into a an IconFontsImageList with all functionality (stretch, color, opacity, grayscale and more...)** |
 
+### Index help guide
+
+Go to the [Index](Index) of the guide form complete support!
+
 ## Actual official version 2.1 (VCL) and 1.5 (FMX)
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
@@ -78,10 +82,6 @@ Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of 
 Build RunTime package: IconFontsImageList_DXXX and IconFontsImageListFMX_DXXX
 
 Install DesignTime package: dclIconFontsImageList_DXXX and dclIconFontsImageListFMX_DXXX
-
-## Getting started
-
-Start [here](Index) for further information.
 
 ## License
 
