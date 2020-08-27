@@ -1,6 +1,6 @@
 ## Welcome to the IconFontsImageList guide (VCL & FMX)
 
-![Delphi 10.4 Sydney Support](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/SupportingDelphi.jpg)
+### Actual official version 2.2 (VCL) and 1.5 (FMX)
 
 | Component | Description |
 | - | - |
@@ -12,8 +12,6 @@
 ### Index help guide
 
 Go to the [Index](Index) of the guide form complete support!
-
-## Actual official version 2.2 (VCL) and 1.5 (FMX)
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
