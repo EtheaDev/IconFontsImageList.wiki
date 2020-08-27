@@ -34,16 +34,17 @@ This image shows the component editor and the CharMap (VCL version)
 This image shows the demo and the component editor (FMX version)
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/SampleFMX.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/SampleFMX.jpg)
 
-## Video tutorial (italian only)
-
-Watch this video tutorial on Youtube:
-[![Watch the video](https://img.youtube.com/vi/7qbPQSn2qvM/maxresdefault.jpg)](https://youtu.be/7qbPQSn2qvM)
-
 ## Quick overview of IconFontsImageList VCL Version ##
 
 Use the [advanced Component Editor (VLC)](Component-Editor-(VCL)) to easily create your Font Icons, from different Fonts:
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg)
+
+## From D10.3: use TIconFontsImageCollection with native TVirtualImageList ##
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsImageCollectionNativeVirtualImageList.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsImageCollectionNativeVirtualImageList.jpg)
+
+For recent versions of Delphi the recommended combination should be **TIconFontsImageCollection + TVirtualImageList**. Don't forget also the importance of PreserveItems when you have a large ImageCollection with many linked Actions. Without setting this property to "True", everytime you add or remove an icon in the collection, you have to check and change the ImageIndex of all the Actions.
 
 Change the color of all Icons of your application with "one line of code", according to the active VCL Style:
 
