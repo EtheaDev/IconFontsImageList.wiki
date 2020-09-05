@@ -6,9 +6,17 @@ A. Yes, they are completely free of use, under Apache license version 2.0.
 
 ***
 
+**Q. Why I need to use IconFontsImageCollection? to develop High-DPI app?**
+
+A. Because you can centralize the collection of the Icons in a single place (generally a Datamodule). Then you can use a TIconFontsVirtualImageList or the best choice of TVirtualImageList (available from D10.3) on every Form you need the Icons. TIconFontImageList remains only for backward compatibility or if you are building a single form application.
+
+***
+
 **Q. The MaterialDesignIcons font used in the demos is free to use?**
 
-A. Yes, it's completely free of use, under Apache license version 2.0: download it from here: [https://github.com/Templarian/MaterialDesign-Font](https://github.com/Templarian/MaterialDesign-Font).
+A. Yes, it's completely free of use, under Apache license version 2.0: download it from here: [https://github.com/Templarian/MaterialDesign-Font](https://github.com/Templarian/MaterialDesign-Font). 
+
+Notice that The ttf files is released periodically, so we periodically align the unit Icons.MaterialDesign.pas that contains a mapping for codepoint and Name of the Icons.
 
 You can find more Icon Fonts free to use in the web. 
 
@@ -16,14 +24,15 @@ You can find more Icon Fonts free to use in the web.
 
 **Q. Which Delphi version is supported?**
 
-A. The VCL component works from Delphi 7 to current version. The FMX component works from Delphi 10.1 to current. For some Delphi versions you there isn't the specific package in the repo, but you can start with a package of a similar Delphi version. You can also try to recompile FMX version with early versions of Delphi: we provide only packages from Delphi 10.1.
+A. The VCL components works from Delphi 7 to current version. The FMX component works from Delphi 10.1 to current. For some Delphi versions you there isn't the specific package in the repo, but you can start with a package of a similar Delphi version. You can also try to recompile FMX version with early versions of Delphi: we provide only packages from Delphi 10.1.
+
 For non-unicode Delphi version (Like Delphi 7) you cannot use characters with "surrogate pairs".
 
 ***
 
 **Q. At run-time I need the Font installed on the system?**
 
-A. Yes or no, it depends by the use of the component: if you don't need to resize or change color of the icons, you can store the Bitmap into dfm file: at runtime the icons are loaded from dfm without the need of the Fonts used to build them.
+A. It depends: you can Install it during deploy of the application or load the Fonts responding to the Event Handler OnFontMissing of the IconFontsImageCollection or IconFontsImageList as explaide
 
 ***
 
@@ -41,11 +50,14 @@ You can also do it in the FMX component Editor:
 
 A. Yes, it is very simple: in the VCL version you need only one line of code:
 ```pascal
+IconFontsVirtualImageList.Size := Value;
+```
+```pascal
 IconFontsImageList.Size := Value;
 ```
 The imagelist redraw all the Icons with perfect rescaling!
 
-If you are building an High-DPI enabled application, the component resize itself according to the Form where it is placed, but if the component is placed into a Datamodule, you must resize icons by yourself, settings the new size.
+If you are building an High-DPI enabled application, the components resize itself according to the Form where it is placed.
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeSize.gif)
 
@@ -55,13 +67,16 @@ A. In the FMX you don't need to write nothing: if you are using the AutoSizeBitm
 
 A. Yes, it is very simple: you need only one line of code:
 ```pascal
+UpdateIconFontsColorByStyle(IconFontsImageCollection);
+```
+```pascal
 UpdateIconFontsColorByStyle(IconFontsImageList);
 ```
-The imagelist redraw all the Icons with a color compatible with the active VCLStyle!
+The imagelist redraw all the Icons with a color "compatible" with the active VCLStyle!
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/DemoChangeStyle.gif)
 
 **Q. The component uses GDI+ for rendering the icons?**
 
-A. Yes, if you are using a Delphi version from XE6 to actual the icons are rendered with GDI+: look at the differences:
+A. Yes, if you are using a Delphi version from XE4 to actual the icons are rendered with GDI+: look at the differences:
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/GDI+compare.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/GDI+compare.png)
