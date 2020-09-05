@@ -115,7 +115,7 @@ You can use the component linked to an IconFontsImageList, using "ImageIndex" pr
 
 ## TIconFontsImageList component
 
-TIconFontsImageList is a VCL component for Delphi derived from TDragImageList component, that auto-build icons using a collection of TIconFontsImageListItems embedded.
+TIconFontsImageList is a VCL component for Delphi derived from TDragImageList component, that auto-build icons using a collection of TIconFontsImageListItems embedded. Must be used **only** with a single-form application. To avoid High-DPI on multi-form application we recommend to use always TIconFontsImageCollection + TIconFontsVirtualImageList (before D10.3) or TIconFontsImageCollection + TVirtualImageList (from D10.3).
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
