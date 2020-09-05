@@ -87,9 +87,35 @@ Setting "Size" resize all Icons at new size: you cannot have icons in different 
 ### Advanced Component Editor
 At design time is very easy to build the Icons using the   * [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
 
+## TIconFontImage component
+TIconFontImage is a VCL component for Delphi derived from TImage component, to easily show a single Icon at any resolution.
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png)
+
+You can use the component linked to an IconFontsImageList, using "ImageIndex" property, or you can specify all the Icon properties.
+
+## Properties
+### With an ImageList:
+* ImageList (TIconFontsImageList)
+* ImageIndex
+
+### Without an ImageList:
+* FontName 
+* FontColor
+* Opacity (from 255 to 0: default 255)
+* DisabledFactor (255 to 0: default 100)
+* FontIconDec: Character value in decimal (stored into dfm)
+* Character: Character value (not stored)
+* FontIconHex: Character value in hexadecimal (not stored)
+* Width
+* Height
+* IconName (optional)
+* Stretch
+* Center
+
 ## TIconFontsImageList component
 
-TIconFontsImageList is a VCL component for Delphi derived from TImageList component, that auto-build icons using a collection of TIconFontsImageListItems.
+TIconFontsImageList is a VCL component for Delphi derived from TDragImageList component, that auto-build icons using a collection of TIconFontsImageListItems embedded.
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png)
 
@@ -117,7 +143,6 @@ At item level you can define:
 * FontColor (if different from default)
 * MaskColor* (if different from default)
 
-
 ### Methods
 **Method available for single Icon:**
 * AddIcon
@@ -136,33 +161,7 @@ Setting "FontName", "FontColor" (or "MaskColor" for non GDI+) updates all attrib
 Setting "Size" resize all Icons at new size: you cannot have icons in different size in the same IconFontImageList.
 
 ### Advanced Component Editor
-At design time is very easy to build the Icons using the   * [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
-
-## TIconFontImage component
-TIconFontImage is a VCL component for Delphi derived from TImage component, to easily show a single Icon at any resolution.
-
-![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontImageComponentIcon.png)
-
-You can use the component linked to an IconFontsImageList, using "ImageIndex" property, or you can specify all the Icon properties.
-
-## Properties
-### With an ImageList:
-* ImageList (TIconFontsImageList)
-* ImageIndex
-
-### Without an ImageList:
-* FontName 
-* FontColor
-* Opacity (from 255 to 0: default 255)
-* DisabledFactor (255 to 0: default 100)
-* FontIconDec: Character value in decimal (stored into dfm)
-* Character: Character value (not stored)
-* FontIconHex: Character value in hexadecimal (not stored)
-* Width
-* Height
-* IconName (optional)
-* Stretch
-* Center
+At design time is very easy to build the Icons using the [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
 
 Look how to use the component with the [Demo Project (VCL)](Demo-(VCL))
 
