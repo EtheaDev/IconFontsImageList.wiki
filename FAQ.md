@@ -6,7 +6,7 @@ A. Yes, they are completely free of use, under Apache license version 2.0.
 
 ***
 
-**Q. Why I need to use IconFontsImageCollection? to develop High-DPI app?**
+**Q. Why do I need to use IconFontsImageCollection to develop High-DPI app?**
 
 A. Because you can centralize the collection of the Icons in a single place (generally a Datamodule). Then you can use a TIconFontsVirtualImageList or the best choice of TVirtualImageList (available from D10.3) on every Form you need the Icons. TIconFontImageList remains only for backward compatibility or if you are building a single form application.
 
@@ -30,9 +30,9 @@ For non-unicode Delphi version (Like Delphi 7) you cannot use characters with "s
 
 ***
 
-**Q. At run-time I need the Font installed on the system?**
+**Q. At run-time, do I need the Font(s) installed on the system?**
 
-A. It depends: you can Install it during deploy of the application or load the Fonts responding to the Event Handler OnFontMissing of the IconFontsImageCollection or IconFontsImageList as explaide
+A. For FMX alway yes. For VCL Windows it depends: you can Install them during deploy of the application or load the Fonts responding to the Event Handler OnFontMissing of the IconFontsImageCollection or IconFontsImageList: you can find an example into the Demo App.
 
 ***
 
