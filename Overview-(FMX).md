@@ -37,9 +37,11 @@ if you want, you can also use specific values for every item of:
 
 **TIconFontsImageList Implicit Methods:**
 
-Setting "FontName", "FontColor", "Opacity" updates all attributes of any source item with no specific value assigned.
+Setting "FontName", "FontColor", "Opacity", "Zoom" updates all attributes of any source item with no specific value assigned.
 
 Setting "Size" resize all Icons at new size (not used when AutoResizeBitmap is True)
+
+Use "Width" and "Height" if you want to have different proportion of Icons.
 
 ### Advanced Component Editor
 At design time is very easy to build the Icons using the * [The Advanced Component Editor](Component-Editor-(FMX)) supplied with the component.
