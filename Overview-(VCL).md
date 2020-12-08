@@ -56,6 +56,7 @@ TIconFontsVirtualImageList is a VCL component for Delphi derived from TIconFonts
 At component level you can define:
 * ImageCollection
 * Size (in pixel) of the icons
+* Width and Height (in pixel) if different
 * StoreBitmap (default false) to save Bitmap into dfm (available only from Delphi 10.3): with other Delphi version the bitmap is always stored into dfm such any other ImageList.
 
 and some default values if not defined at Item level:
@@ -130,6 +131,7 @@ The Components are available at "Ethea" page, after installing the design-time P
 
 At component level you can define:
 * Size (in pixel) of the icons
+* Width and Height (in pixel) if different
 * StoreBitmap (default false) to save Bitmap into dfm (available only from Delphi 10.3): with other Delphi version the bitmap is always stored into dfm such any other ImageList.
 
 and some default values if not defined at Item level:
