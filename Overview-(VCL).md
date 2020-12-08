@@ -116,6 +116,7 @@ You can use the component linked to an IconFontsImageList, using "ImageIndex" pr
 * IconName (optional)
 * Stretch
 * Center
+* Zoom
 
 ## TIconFontsImageList component
 
