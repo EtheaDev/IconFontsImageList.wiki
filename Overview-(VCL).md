@@ -13,7 +13,9 @@ TIconFontsImageCollection is a VCL component for Delphi derived from TComponent 
 At component level you can define some "default" properties that can be undefined at Item level:
 * FontName 
 * FontColor
+* Zoom
 * MaskColor*
+
 
 At item level of IconFontItems you can define:
 * Character: WideString (with support of surrogate pair) (not stored)
@@ -81,8 +83,10 @@ Notice that those methods (excluding RedrawImages) are propagated to the linked 
 
 **Implicit Methods:**
 
-Setting "FontName", "FontColor" (or "MaskColor" for non GDI+) updates all attributes of any item of the linked collection with no specific value assigned.
+Setting "FontName", "FontColor" (or "MaskColor" for non GDI+), "Zoom" updates all attributes of any item of the linked collection with no specific value assigned.
 Setting "Size" resize all Icons at new size: you cannot have icons in different size in the same IconFontImageList.
+
+Use "Width" and "Height" if you want a different proportion for Icons.
 
 ### Advanced Component Editor
 At design time is very easy to build the Icons using the   * [The Advanced Component Editor](Component-Editor-(VCL)) supplied with the component.
