@@ -1,6 +1,6 @@
 ## Welcome to the IconFontsImageList guide (VCL & FMX)
 
-### Actual official version 2.5.0 (VCL) and 1.7.0 (FMX)
+### Actual official version 2.5.1 (VCL) and 1.7.1 (FMX)
 
 | Component | Description |
 | - | - |
