@@ -1,6 +1,6 @@
 ## Import Icons from Char Map
 
-Into [Advanced Image Editor](Image-Editor) you can use the custom "Char Map" or the "Icon Builder".
+Into [Component Editor (VCL)](Component-Editor-(VCL)) you can use the custom "Char Map" or the "Icon Builder".
 
 In this figure you can see the steps to import Icons:
 
