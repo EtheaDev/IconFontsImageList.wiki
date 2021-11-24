@@ -4,7 +4,12 @@ You can set IconFontsImageList properties using the classic Delphi Object inspec
 
 ## Operations
 In this figure you can see the advanced component editor for VCL version used by the IconFontsImageCollection component:
+
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditor.jpg)
+
+And the same component editor into dark IDE:
+
+![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorDark.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/ImageEditorDark.jpg)
 
 At the left you can see and select categoriries of the Icons.
 
