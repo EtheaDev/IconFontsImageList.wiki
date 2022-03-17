@@ -1,6 +1,6 @@
 ## Welcome to the IconFontsImageList guide (VCL & FMX)
 
-### Actual official version 3.1.0 (VCL+FMX)
+### Actual official version 3.2.0 (VCL+FMX)
 
 | Component | Description |
 | - | - |
@@ -8,6 +8,16 @@
 | ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsVirtualImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsVirtualImageListComponentIcon.png) | **TIconFontsVirtualImageList** is a special "virtual" ImageList for Delphi linked to an IconFontsImageCollection (only for VCL) to simplify use of "Font Icons" (resize, color and more...) |
 | ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageComponentIcon.png) | **TIconFontImage** is an extended Image component for Delphi (VCL+FMX) to show any Icon Font directly or included into a an IconFontsImageList with all functionality (stretch, color, opacity and more...) |
 | ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png](https://github.com/EtheaDev/IconFontsImageList/blob/master/Packages/IconFontsImageListComponentIcon.png) | **TIconFontsImageList** is an extended ImageList for Delphi (VCL+FMX) to simplify use of Icon Fonts (resize, color and more...). Use only for simple application with one form. |
+
+## Installation
+
+Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of your Delphi version located in: IconFontsImageList\Packages\DXXX. For Delphi7 the file to open is "IconFontsImageListPackage.bpg".
+
+Build RunTime package: IconFontsImageList_DXXX and IconFontsImageListFMX_DXXX
+
+Install DesignTime package: dclIconFontsImageList_DXXX and dclIconFontsImageListFMX_DXXX
+
+WARNING: from versione 3.1.0 to 3.2.0 the package names for Delphi 10.4 and 11 are changed to Libsuffix (auto), so you must uninstall older packages before installing new packages.
 
 ## Very important notice:
 
@@ -79,14 +89,6 @@ The Demos uses the *materialdesignicons-webfont.ttf* Icon-Font, so you must inst
 **WARNING:**
 
 Take care of different versions of the same Font, as explained here: [Deploy of the application](Deploy-Applications).
-
-## Installation
-
-Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of your Delphi version located in: IconFontsImageList\Packages\DXXX. For Delphi7 the file to open is "IconFontsImageListPackage.bpg".
-
-Build RunTime package: IconFontsImageList_DXXX and IconFontsImageListFMX_DXXX
-
-Install DesignTime package: dclIconFontsImageList_DXXX and dclIconFontsImageListFMX_DXXX
 
 ## License
 
