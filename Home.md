@@ -13,9 +13,7 @@
 
 Clone repository, open Package Group "IconFontsImageGroupPackages.groupproj" of your Delphi version located in: IconFontsImageList\Packages\DXXX. For Delphi7 the file to open is "IconFontsImageListPackage.bpg".
 
-Build RunTime package: IconFontsImageList_DXXX and IconFontsImageListFMX_DXXX
-
-Install DesignTime package: dclIconFontsImageList_DXXX and dclIconFontsImageListFMX_DXXX
+Open your package group from \svgIconImageList\Packages\DelphiVersion folder, (for example IconFontsImageGroupPackages.groupproj), then buil all run-time packages and install design-time packages.
 
 WARNING: from versione 3.1.0 to 3.2.0 the package names for Delphi 10.4 and 11 are changed to Libsuffix (auto), so you must uninstall older packages before installing new packages.
 
