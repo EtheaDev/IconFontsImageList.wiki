@@ -29,7 +29,7 @@ begin
   begin
     //If the font file is not available
     MessageDlg(Format('Warning: "%s" font is not present in your system!'+sLineBreak+
-      'Please download at https://materialdesignicons.com and install it, because this demo is based on this font.',
+      'Please download at https://github.com/Templarian/MaterialDesign-Webfont and install it, because this demo is based on this font.',
         [AFontName]), mtError, [mbOK], 0);
   end;
 end;
