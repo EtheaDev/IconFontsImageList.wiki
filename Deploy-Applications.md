@@ -11,7 +11,7 @@ The Demos uses the **Material Design Icons Desktop.ttf** Font file: you must ins
 
 **PREVIEW**
 
-In the same folder you can find a very useful preview of the icons present in the font opening the **cheatsheet.html** file.
+In the same folder you can find a very useful preview of the icons present in the font opening the **preview.html** file.
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesignIconsDesktopPreview.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/MaterialDesignIconsDesktopPreview.jpg)
 
