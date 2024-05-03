@@ -15,7 +15,7 @@ var
 begin
   inherited;
   //The "material desktop font is not installed into system: load and install now from disk
-  LFontFileName := ExtractFilePath(Application.ExeName)+'..\Fonts\Material Design Icons Desktop.ttf';
+  LFontFileName := ExtractFilePath(Application.ExeName)+'..\Fonts\Material Design Icons.ttf';
   if FileExists(LFontFileName) then
   begin
     {$IFNDEF D2010+}
