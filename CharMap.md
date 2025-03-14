@@ -1,6 +1,6 @@
 # IconFonts Char Map
 
-From the [advanced Image Editor](Image-Editor), now you can open the custom CharMap form (built on IconFontsImageList component itself):
+From the [advanced Component Editor](Component-Editor-(VCL)), now you can open the custom CharMap form (built on IconFontsImageList component itself):
 
 ![https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsCharMap.jpg](https://github.com/EtheaDev/IconFontsImageList/blob/master/Demo/Images/IconFontsCharMap.jpg)
 
